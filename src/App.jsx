@@ -32,7 +32,6 @@ function App() {
             Explore innovation, research, student achievements,
             and technical learning opportunities.
           </p>
-          <p>CloudForge Release: Version 2.0</p>
           <a className="primary-btn" href="#about">
             Explore Department
           </a>
