@@ -38,3 +38,17 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+
+# CloudForge Lambda deployment packages
+/terraform/*.zip
+
+# Temporary EventBridge testing files
+/terraform/cloudforge-pattern.json
+/terraform/cloudforge-test-event.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Terraform crash logs
+crash.*.log
