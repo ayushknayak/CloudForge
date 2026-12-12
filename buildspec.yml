@@ -11,11 +11,15 @@ phases:
 
   build:
     commands:
-      - echo "Building CloudForge website..."
+      - echo "Building React website..."
       - npm run build
       - test -f dist/index.html
 
+      - echo "Preparing Amplify-compatible build..."
+      - node scripts/prepare-amplify.mjs
+      - test -f dist-amplify/index.html
+
 artifacts:
-  base-directory: dist
+  base-directory: dist-amplify
   files:
     - '**/*'
