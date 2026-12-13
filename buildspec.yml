@@ -1,4 +1,3 @@
-
 version: 0.2
 
 phases:
@@ -8,6 +7,11 @@ phases:
     commands:
       - echo "Installing dependencies..."
       - npm ci
+
+  pre_build:
+    commands:
+      - echo "Running dependency security audit..."
+      - npm audit --audit-level=high
 
   build:
     commands:
