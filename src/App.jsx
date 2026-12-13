@@ -33,7 +33,7 @@ function App() {
             and technical learning opportunities.
           </p>
 
-<p>Anubhav Chutiya Hai </p>          <a className="primary-btn" href="#about">
+         <a className="primary-btn" href="#about">
             Explore Department
           </a>
         </div>
