@@ -32,7 +32,8 @@ function App() {
             Explore innovation, research, student achievements,
             and technical learning opportunities.
           </p>
-          <a className="primary-btn" href="#about">
+
+<p>Anubhav Chutiya Hai </p>          <a className="primary-btn" href="#about">
             Explore Department
           </a>
         </div>
