@@ -1,4 +1,5 @@
 import './App.css'
+import DemoFailure from './cloudforge-intentional-failure-test.jsx';
 const faculty = [
   { name: "Dr. Ananya Sharma", role: "Head of Department" },
   { name: "Dr. Rohan Mehta", role: "Associate Professor" },
