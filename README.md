@@ -265,7 +265,7 @@ The SNS topic `cloudforge-pipeline-alerts` provides email notifications for matc
 
 A direct SNS test notification was successfully received.
 
-**Testing limitation:** EventBridge event-pattern matching and SNS delivery were verified separately. A complete real-pipeline-failure-to-email test was not performed.
+**Testing limitation:** EventBridge event-pattern matching and SNS delivery were verified separately. An end-to-end failure notification test was successfully performed by intentionally introducing an invalid React import. The resulting CodeBuild failure caused CodePipeline to enter the FAILED state, and an SNS email notification was received.
 
 ---
 
@@ -367,13 +367,22 @@ The CloudForge implementation was tested using AWS CLI commands, pipeline execut
 
 ---
 
+### Automated Dependency Security Scanning
+
+AWS CodeBuild runs `npm audit --audit-level=high` during the `pre_build` phase before building the React application.
+
+- Dependencies are checked for known high and critical vulnerabilities.
+- Builds fail when the audit detects vulnerabilities at or above the configured severity threshold.
+- A successful AWS CodeBuild execution verified the scan.
+- **Audit result:** 194 dependencies audited, 0 known vulnerabilities reported.
+
 ## 12. Known Limitations
 
 **CloudFront provisioning:** CloudFront distributions could not be created because of AWS account verification restrictions. AWS Amplify provides public HTTPS hosting instead.
 
 **Staging website:** The staging S3 bucket is private. A separate browser-accessible staging website has not been implemented.
 
-**Failure notification testing:** The EventBridge rule and SNS notification system were tested independently, but an actual pipeline failure-to-email test has not been completed.
+**Failure notification testing:** The EventBridge rule and SNS notification system were tested independently, but the complete pipeline failure-to-email notification workflow has been successfully tested.
 
 **Terraform reproducibility:** Lambda ZIP packaging is not fully automated for a fresh Terraform checkout.
 
