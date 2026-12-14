@@ -367,7 +367,7 @@ The CloudForge implementation was tested using AWS CLI commands, pipeline execut
 
 ---
 
-### Automated Dependency Security Scanning
+### Automated Dependency 
 
 AWS CodeBuild runs `npm audit --audit-level=high` during the `pre_build` phase before building the React application.
 
