@@ -97,7 +97,7 @@ The following diagram represents the complete CloudForge CI/CD architecture, inc
 4. The generated build files are packaged as deployment artifacts.
 5. CodePipeline deploys the artifacts to the staging S3 bucket.
 6. The pipeline pauses at the manual approval checkpoint.
-7. After approval, the same build artifact is deployed to the production S3 bucket.
+7.  the same build artifact is deployed to the production S3 bucket.
 8. AWS Lambda retrieves the approved artifact and initiates deployment through Amplify.
 9. AWS Amplify publishes the application to the public HTTPS website.
 
