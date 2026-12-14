@@ -32,6 +32,7 @@ function App() {
             Explore innovation, research, student achievements,
             and technical learning opportunities.
           </p>
+          <p>DEmo for changing </p>
 
          <a className="primary-btn" href="#about">
             Explore Department
